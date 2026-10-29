@@ -17,6 +17,7 @@ Or inside Claude Code: `/plugin marketplace add lucastosetto/dev-skills`, then `
 | Skill | What it does |
 |---|---|
 | `implement` | Ticket → worktree → spec + QA plan → code → verify → docs → local commit → push/PR (confirmed) |
+| `triage` | Read-only first look at a Slack message, ticket, PR or report: what it needs, which skill fits, drafted reply and ticket |
 | `investigate` | Read-only root cause with logs, metrics, traces and data; drafts the ticket and support reply |
 | `pr-review` | Critical-only review against the linked ticket; `re-review` checks follow-up rounds |
 | `address-comments` | Works through review comments on your PR: fixes valid ones, short replies, resolves bot threads |
