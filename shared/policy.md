@@ -111,6 +111,27 @@ Apply notes without asking. When the user says "remember for this project: X", a
 `## Mine` → `### <skill>` (or `### general`) in the profile. When they say "remember everywhere: X",
 add it to `defaults.md`. Neither needs confirmation.
 
+## Session title
+Name the chat session after the work, as soon as the subject is known (after reading the ticket,
+PR or report, before the heavy work). Only the skill the user invoked does this, never a skill run
+by another one.
+- Tool: find a session-rename tool with ToolSearch ("set session title"), e.g.
+  `set_session_title` with `session_id: "self"`. None available (plain CLI): skip silently.
+- Format: `<Verb> <KEY>: <short subject>`, at most ~60 characters, subject in the ticket's own words.
+  | Skill | Title |
+  |---|---|
+  | implement | `Implement DEV-1234: Shared email optional` |
+  | investigate | `Investigate DEV-1234: Duplicate SMS reminders` (no ticket: the symptom) |
+  | triage | `Triage: <one-line gist of the item>` |
+  | spec / qa-plan / qa / document / demo | `Spec DEV-1234: <subject>` etc. |
+  | pr-review | `Review PR #4387: <PR title>` |
+  | address-comments / pr-follow-up / resolve-conflicts | `PR #4387 follow-up: <PR title>` (several PRs: `PR follow-up: N PRs`) |
+  | deploy | `Deploy <branch> to staging` / `Deploy to prod` |
+  | observe | `Observe <what>: <window>` |
+  | sprint / standup / todo | `Sprint plan <sprint name>`, `Standup <date>`, `To do <date>` |
+- Rename again only if the subject changes (e.g. triage hands off to implement in this session).
+- The app may ask the user to approve when they named the session themselves; a refusal is final.
+
 ## Tools
 - Find tools by capability, not by hardcoded name: use ToolSearch with keywords (e.g. "jira issue",
   "linear issue", "bitbucket pull request", "grafana loki", "sentry issue", "slack message").

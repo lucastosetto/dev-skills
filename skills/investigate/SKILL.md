@@ -12,6 +12,7 @@ description: >-
 # Investigate
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Goal: explain **why** it happened, proven with data. Output is a finding, not a fix.
 
 ## Rules

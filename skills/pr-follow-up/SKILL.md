@@ -13,6 +13,7 @@ argument-hint: "[pr urls|numbers|all]"
 # PR follow-up
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Host commands: `../../shared/references/pr-hosts.md`.
 
 ## 1. Pick the PRs

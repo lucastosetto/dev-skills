@@ -13,6 +13,7 @@ model: haiku
 # Standup
 
 Follow `../../shared/policy.md`. Reads only.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## 1. Window
 - Start: the previous business day's daily (business days as defined in the `sprint` skill), using `daily_time` from `### standup` in `defaults.md` or the

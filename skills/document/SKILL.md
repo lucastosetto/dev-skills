@@ -10,6 +10,7 @@ description: >-
 # Document
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` if not loaded this session.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## 1. What changed
 Diff the branch against the base branch. Find user-visible and API changes: new/changed routes,

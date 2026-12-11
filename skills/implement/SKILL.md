@@ -11,6 +11,7 @@ argument-hint: "<ticket key|url|description> [autonomous|balanced|guided]"
 # Implement
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Input: a ticket key/URL or a written requirement. With none given and none inferable from the
 conversation or current branch name, ask for it (the only upfront question).
 

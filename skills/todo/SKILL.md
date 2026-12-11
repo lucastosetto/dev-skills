@@ -16,6 +16,7 @@ model: haiku
 Follow `../../shared/policy.md` (including **Unattended runs** when started by a routine or
 schedule). Reads only. Never drafts, replies or acts on what an item asks: the report is the output,
 and other skills pick items from it.
+Set the session title per the policy's "Session title".
 
 Config from `### todo` (profile `## Mine`, then `defaults.md`):
 - `deliver`: `chat` (default), `slack-dm` (send the report to your own Slack DM, no approval

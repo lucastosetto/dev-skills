@@ -11,6 +11,7 @@ argument-hint: "<feature|endpoint|ticket|deploy> [env] [window]"
 # Observe
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` if not loaded this session.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Reads only. Tool notes: `../../shared/references/observability.md`.
 
 ## 1. Frame

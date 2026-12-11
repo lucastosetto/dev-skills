@@ -10,6 +10,7 @@ description: >-
 # Resolve conflicts
 
 Follow `../../shared/policy.md`.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## Orient
 Read the actual hunks; never guess from filenames.

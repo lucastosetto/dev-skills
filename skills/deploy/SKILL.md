@@ -13,6 +13,7 @@ argument-hint: "staging|prod [changelog|rollback]"
 # Deploy
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Methods, flags and rollback options: `../../shared/references/deploy.md`.
 Apply the profile's `### deploy` notes (caveats, order, post-deploy tasks) and show the relevant ones
 in each confirmation line. If the profile names a project skill for a step, run it for that step.

@@ -10,6 +10,7 @@ argument-hint: "[spec path|ticket] [minimal|full]"
 # QA plan
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` if not loaded this session.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## Inputs
 The spec (`spec.md`) or context for the ticket if present; otherwise the current branch's diff

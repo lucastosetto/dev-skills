@@ -11,6 +11,7 @@ argument-hint: "[verify|repro] [qa-plan path|scenario]"
 # QA
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` if not loaded this session.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Project-agnostic: discover how the project works from the profile and its docs; don't assume a stack.
 
 **Modes:** `verify` (default when the branch has changes): prove the work meets its criteria.

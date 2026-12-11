@@ -15,6 +15,7 @@ model: sonnet
 # Sprint
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` for the current repo to find the
+Set the session title per the policy's \"Session title\" once the subject is known.
 tracker and board. Tracker queries: `../../shared/references/trackers.md`.
 The plan belongs to the **board**, not a repo: `~/.dev-skills/plans/<board-slug>/<sprint-slug>.md`.
 Never changes the tracker; ticket updates the user wants go on the confirmation list.

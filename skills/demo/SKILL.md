@@ -12,6 +12,7 @@ model: sonnet
 # Demo
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## 1. Material
 Run `dev-skills:gather-context` on the ticket/PR, and read the diff (or merged PRs for a feature).

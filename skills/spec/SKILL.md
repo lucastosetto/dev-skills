@@ -11,6 +11,7 @@ argument-hint: "<ticket|url|context path> [rfc]"
 # Spec
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` if not loaded this session.
+Set the session title per the policy's \"Session title\" once the subject is known.
 
 ## 1. Context
 Use an existing `context.md` for this ticket if there is one; otherwise run

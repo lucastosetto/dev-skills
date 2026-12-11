@@ -12,6 +12,7 @@ description: >-
 # Triage
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Goal: decide **what this item needs** and hand back next steps to approve. Output is a short read plus options, not a fix.
 
 ## Rules

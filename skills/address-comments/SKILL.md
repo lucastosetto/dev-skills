@@ -11,6 +11,7 @@ argument-hint: "[pr url|number]"
 # Address comments
 
 Follow `../../shared/policy.md`. Run `dev-skills:project-profile` first.
+Set the session title per the policy's \"Session title\" once the subject is known.
 Host commands: `../../shared/references/pr-hosts.md`.
 
 ## 1. Fetch
