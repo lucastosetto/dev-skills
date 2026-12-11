@@ -117,10 +117,10 @@ PR or report, before the heavy work). Only the skill the user invoked does this,
 by another one.
 - Tool: find a session-rename tool with ToolSearch ("set session title"), e.g.
   `set_session_title` with `session_id: "self"`. None available (plain CLI): skip silently.
-- Format: `<Verb> <KEY>: <short subject>`, at most ~60 characters, subject in the ticket's own words.
+- Format: `<Verb> <KEY>: <short subject>` (implement drops the verb), at most ~60 characters, subject in the ticket's own words.
   | Skill | Title |
   |---|---|
-  | implement | `Implement DEV-1234: Shared email optional` |
+  | implement | `DEV-1234: Shared email optional` (no verb) |
   | investigate | `Investigate DEV-1234: Duplicate SMS reminders` (no ticket: the symptom) |
   | triage | `Triage: <one-line gist of the item>` |
   | spec / qa-plan / qa / document / demo | `Spec DEV-1234: <subject>` etc. |
